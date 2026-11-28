@@ -1,0 +1,33 @@
+name: HelixHost
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+targets:
+  HelixHost:
+    type: application
+    platform: macOS
+    sources:
+      - Sources
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Helix Host
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        NSPrincipalClass: NSApplication
+        LSApplicationCategoryType: public.app-category.music
+        NSMicrophoneUsageDescription: Helix Host needs audio input to feed your guitar signal into Helix Native.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.helixhost
+        PRODUCT_NAME: Helix Host
+        SWIFT_VERSION: "5.0"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        # Third-party AU plug-ins are loaded in-process, so no hardened runtime / sandbox.
+        ENABLE_HARDENED_RUNTIME: NO
+        ENABLE_APP_SANDBOX: NO
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        DEVELOPMENT_TEAM: ""
+        COMBINE_HIDPI_IMAGES: YES
