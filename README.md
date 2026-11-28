@@ -73,3 +73,7 @@ The state is the plug-in's `ClassInfo` — the same data Logic Pro stores in a p
 - No MIDI input yet (e.g. foot controllers for preset switching).
 - Sample rate isn't selectable in the app; it uses the output device's current rate.
 - Only the Audio Unit version of Helix Native is supported (no VST3 hosting).
+
+## License
+
+[MIT](LICENSE). Helix Native itself is proprietary software by Line 6 and is not included.
