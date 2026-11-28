@@ -39,6 +39,8 @@ mv "build/Build/Products/Release/Helix Host.app" ~/Applications/
 
 Or open `HelixHost.xcodeproj` in Xcode and press **Run**.
 
+The app icon is drawn in code by `Tools/make-icon.swift`; run `swift Tools/make-icon.swift` to regenerate `Sources/Assets.xcassets/AppIcon.appiconset` after tweaking it.
+
 The app is ad-hoc signed and built **without** the hardened runtime and sandbox, because third-party Audio Units are loaded in-process.
 
 ## First launch

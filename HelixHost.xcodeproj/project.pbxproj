@@ -13,12 +13,14 @@
 		CE3131E330B6ED5944162833 /* AudioIO.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE6CBEBC2987B7171CB5E8DE /* AudioIO.swift */; };
 		DAF0D42D5D39891F48CA9B59 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE6A63AE1BE538B7FEA802BD /* Settings.swift */; };
 		F0B2C6D3B449FF25C753C900 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2A10906EF641A87BAF2492 /* AppDelegate.swift */; };
+		F13EEAB8AE238C2F20489B3F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B4E0FE29FE26AA682EA11DA /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		18941832B447ABBC9BB1D432 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
 		22A0FC1D469AEDD725776A2C /* HAL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HAL.swift; sourceTree = "<group>"; };
 		2E2A10906EF641A87BAF2492 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		3B4E0FE29FE26AA682EA11DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		699142DE2A21E459FD258E75 /* PluginHost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PluginHost.swift; sourceTree = "<group>"; };
 		7FE254A042932EF716534A21 /* HelixHost.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelixHost.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		814C268B9C11D95B9415430F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -47,6 +49,7 @@
 			isa = PBXGroup;
 			children = (
 				2E2A10906EF641A87BAF2492 /* AppDelegate.swift */,
+				3B4E0FE29FE26AA682EA11DA /* Assets.xcassets */,
 				DE6CBEBC2987B7171CB5E8DE /* AudioIO.swift */,
 				22A0FC1D469AEDD725776A2C /* HAL.swift */,
 				814C268B9C11D95B9415430F /* Info.plist */,
@@ -65,6 +68,7 @@
 			buildConfigurationList = 92BD545A1E78975DD2CFCC66 /* Build configuration list for PBXNativeTarget "HelixHost" */;
 			buildPhases = (
 				1FFF376A2ABDFABE03D7367E /* Sources */,
+				5D7B54089A024835EFD9B131 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -110,6 +114,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5D7B54089A024835EFD9B131 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F13EEAB8AE238C2F20489B3F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1FFF376A2ABDFABE03D7367E /* Sources */ = {
